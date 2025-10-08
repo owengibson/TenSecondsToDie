@@ -13,11 +13,12 @@ namespace TSTD
         [SerializeField] private float moveSpeed;
         
         private Rigidbody _rigidbody;
+        private Vector3 _startAcceleration;
 
         private void Start()
         {
-            Input.gyro.enabled = true;
             _rigidbody = GetComponent<Rigidbody>();
+            _startAcceleration = new Vector3(Input.acceleration.x, 0f, Input.acceleration.z);
         }
 
         private void Update()
@@ -28,7 +29,10 @@ namespace TSTD
 
         private void FixedUpdate()
         {
-            _rigidbody.AddForce(acceleration * moveSpeed);
+            if(Timer.startGameCountdown)
+            {
+                _rigidbody.AddForce(acceleration * moveSpeed);
+            }
         }
     }
 }

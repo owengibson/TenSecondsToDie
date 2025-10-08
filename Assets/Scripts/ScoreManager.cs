@@ -3,10 +3,11 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class ScoreManager : MonoBehaviour
 {
-    [SerializeField] private TMP_InputField inputName;
+    [SerializeField] private InputField inputName;
     private string scoreString;
 
     public void SubmitScore()

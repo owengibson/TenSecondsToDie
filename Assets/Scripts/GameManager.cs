@@ -28,24 +28,10 @@ namespace TSTD
             {
                 timeCounter += Time.deltaTime;
             }
+
+            if (Input.GetKeyDown(KeyCode.F12)) EventManager.GameOver?.Invoke();
         }
 
-        //IEnumerator Countdown(int seconds)
-        //{
-        //    int count = seconds;
-
-        //    while (count > 0)
-        //    {
-        //        startCountdownTimer.text = count.ToString();
-        //        // display something...
-        //        yield return new WaitForSeconds(1);
-        //        count--;
-        //    }
-
-        //    // count down is finished...
-        //    startCountdownTimer.text = "";
-        //    isGameActive = true;
-        //}
 
         private void EndScreen()
         {
