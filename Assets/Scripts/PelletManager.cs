@@ -88,7 +88,7 @@ namespace TSTD
                 zSpawn = Random.Range(-5.8f, 5.8f);
                 spawnPos = new Vector3(xSpawn, 0.5f, zSpawn);
                 playerPos = new Vector2(player.position.x, player.position.z);
-                directionSpawnLimit = playerPos + new Vector2(playerRB.velocity.x, playerRB.velocity.z) * velocityMultiplier;
+                directionSpawnLimit = playerPos + new Vector2(playerRB.linearVelocity.x, playerRB.linearVelocity.z) * velocityMultiplier;
                 directionality = Vector2.Angle(spawnPos, directionSpawnLimit);
 
                 spawnCounter++;

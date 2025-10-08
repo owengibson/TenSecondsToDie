@@ -28,7 +28,7 @@ namespace TSTD
 
         private void OnDrawGizmos()
         {
-            Debug.DrawLine(transform.position, transform.position + rb.velocity * velocityMultiplier);
+            Debug.DrawLine(transform.position, transform.position + rb.linearVelocity * velocityMultiplier);
         }
     }
 }

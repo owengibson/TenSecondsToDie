@@ -3,7 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using Dan.Enums;
 using Dan.Models;
-using Newtonsoft.Json;
+using Unity.Plastic.Newtonsoft.Json;
 using UnityEngine;
 using UnityEngine.Networking;
 
